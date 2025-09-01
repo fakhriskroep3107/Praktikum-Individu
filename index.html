@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Jaringan Komputer & Web HTML</title>
+    <meta name="description" content="Halaman latihan praktikum HTML dengan tema jaringan komputer dan web.">
+</head>
+<body>
+    <!-- Judul Halaman -->
+    <header>
+    <h1 id="home">Portal Jaringan Komputer & Web HTML</h1>
+    <p>Belajar <strong>Jaringan Komputer</strong> sekaligus memahami <em>HTML</em> untuk membangun web.</p>
+    <nav>
+        <a href="#pengantar">Pengantar</a> |
+        <a href="#materi">Materi</a> |
+        <a href="#tabel">Tabel</a> |
+        <a href="#form">Form</a> |
+        <a href="#media">Media</a> |
+        <a href="#tentang">Tentang</a>
+    </nav>
+    <hr>
+    </header>
+
+    <!-- Pengantar -->
+    <section id="pengantar">
+    <h2>PENGANTAR</h2>
+    <p><u>Jaringan Komputer</u> adalah kumpulan komputer yang saling terhubung dan dapat berbagi data.</p>
+    <p>Jaringan Komputer juga memudahkan pertukaran data antar perangkat, sedangkan HTML menjadi dasar pembuatan halaman web.</p>
+    <p><b>Contoh Penulisan:</b> Rumus sederhana oksigen dapat ditulis dengan O<sup>2</sup>, dan rumus air H<sub>2</sub>O.</p>
+    <p style="text-indent: 15px;"><blockquote>HTML adalah salah satu bahasa pemrograman untuk membuat web</blockquote></p>
+    <p style="text-indent: 15px;"><blockquote>HTML juga digemari banyak orang untuk belajar pemrograman web dasar</blockquote></p>
+    <p><b><u><i>Semoga tugas ini bermanfaat untuk menambah wawasan dalam bidang teknologi dan informasi</i></u></b></p>
+    </section>
+    
+
+    <!-- Materi -->
+    <section id="materi">
+    <hr aria-hidden="true">
+    <h2>MATERI BELAJAR</h2>
+    <article>
+        <h3>Daftar Materi (ul)</h3>
+        <ul>
+        <li>Pengantar Jaringan Komputer</li>
+        <li>Pengantar HTML</li>
+        </ul>
+    </article>
+    <article>
+        <h3>Langkah Belajar (ol)</h3>
+        <ol>
+        <li>Pelajari dasar jaringan</li>
+        <li>Pahami HTML dasar</li>
+        <li>Praktikkan dengan membuat web sederhana</li>
+        </ol>
+    </article>
+    <article>
+        <h3>Istilah Penting (dl)</h3>
+        <dl>
+        <dt>IP Address</dt>
+        <dd>Alamat numerik unik di jaringan.</dd>
+        <dt>Web</dt>
+        <dd>Perangkat penghubung antar jaringan.</dd>
+        <dt>HTML</dt>
+        <dd>Singkatan dari <em><mark>HyperText Markup Language</mark></em>, yaitu bahasa standar untuk membuat struktur halaman web.</dd>
+        </dl>
+    </article>
+    <p><a href="https://www.gramedia.com/literasi/pengertian-jaringan-komputer/" target="_blank">Baca tentang Jaringan Komputer lebih lanjut di gramedia</a></p>
+    <p><a href="https://www.rumahweb.com/journal/html-adalah/" target="_blank">Baca tentang <code>&lt;HTML&gt;</code> lebih lanjut di rumahweb</a></p>
+    </section>
+
+    <!-- Tabel -->
+    <section id="tabel">
+    <hr aria-hidden="true">
+    <h2>TABEL PROTOCOL</h2>
+    <table>
+        <table border="1">
+        <caption>Protocol Jaringan Populer</caption>
+        <thead>
+            <tr>
+                <th scope="col">Protocol</th>
+                <th scope="col">Port</th>
+                <th scope="col">Fungsi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">HTTP</th>
+                <td>8080</td>
+                <td>Transfer halaman web</td>
+            </tr>
+            <tr>
+                <th scope="row">HTTPS</th>
+                <td>443</td>
+                <td>Transfer halaman web aman</td>
+            </tr>
+            <tr>
+                <th scope="row">FTP</th>
+                <td>21</td>
+                <td>Transfer file</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Tabel ini hanya contoh, masih banyak Protocol lainnya.</td>
+            </tr>
+        </tfoot>
+    </table>
+    </section>
+
+    <!-- Form -->
+    <section id="form">
+    <hr aria-hidden="true">
+    <h2>FORM SARAN</h2>
+    <form action="#" method="post" novalidate>
+        <fieldset>
+            <legend>Data Pribadi</legend>
+            <p>
+            <label for="nama">Nama Lengkap</label><br>
+            <input type="text" id="nama" name="nama" required placeholder="Nama Anda">
+            </p>
+            <p>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" required placeholder="nama@contoh.com">
+            </p>
+            <p>
+            <label for="telepon">Telepon</label><br>
+            <input type="tel" id="telepon" name="telepon" pattern="[0-9\-\+\s]{8,}" placeholder="+62 812 3456 7890">
+            </p>
+            <p>
+            <label for="tgl">Tanggal Lahir</label><br>
+            <input type="date" id="tgl" name="tgl">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferensi</legend>
+            <p>
+            Jenis Kelamin:<br>
+            <label><input type="radio" name="jk" value="L"> Laki-laki</label>
+            <label><input type="radio" name="jk" value="P"> Perempuan</label>
+            </p>
+            <p>
+            <label for="jurusan">Jurusan</label><br>
+            <select id="jurusan" name="jurusan" required>
+                <option value="">-- pilih --</option>
+                <option>Sistem Informasi</option>
+                <option>Teknik Informatika</option>
+                <option>Ilmu Komputer</option>
+            </select>
+            </p>
+            <p>
+            <label for="kota">Kota (dengan datalist)</label><br>
+            <input id="kota" name="kota" list="daftar-kota" placeholder="Ketik nama kota...">
+            <datalist id="daftar-kota">
+                <option value="Cirebon">
+                <option value="Bandung">
+                <option value="Jakarta">
+            </datalist>
+            </p>
+            <p>
+            <label for="pesan">Pesan</label><br>
+            <textarea id="pesan" name="pesan" rows="4" cols="40" placeholder="Tuliskan pesan..."></textarea>
+            </p>
+            <br>
+            <p>
+            <button type="submit">Kirim</button>
+            <button type="reset">Reset</button>
+            </p>
+        </fieldset>
+        </form>
+    </section>
+
+    <!-- Media -->
+    <section id="media">
+        <hr aria-hidden="true">
+        <h2>MEDIA</h2>
+        <ul>
+            <li><h3>Gambar Topologi</h3></li>
+        </ul>
+        <figure>
+            <img src="assets/images/4A.png" alt="Contoh Topologi Jaringan" width="400">
+            <figcaption>Contoh Gambar Topologi Jaringan Komputer</figcaption>
+        </figure>
+        <br>
+        <ul>
+            <li><h3>Video Pembelajaran HTML</h3></li>
+        </ul>
+        <figure>
+            <video controls width="480" poster="assets/images/html.png">
+            <source src="assets/video/Belajar HTML Dari Nol Sampai Mahir _ Untuk Pemula _ Membuat, Menyimpan Dan Menjalankan HTML.mp4" 
+            type="video/mp4">
+            <figcaption>Contoh Video Pembelajaran HTML</figcaption>
+        </video>
+        </figure>
+        <br>
+        <ul>
+            <li><h3>Audio No Copy Right</h3></li>
+        </ul>
+        <figure>
+        <audio controls>
+            <source src="assets/audio/Different Heaven - Safe And Sound House NCS.mp3" type="audio/mp3">
+            <p>Browser Anda tidak mendukung audio. Silakan unduh <a href="assets/audio/Different Heaven - Safe And Sound House NCS.mp3">
+                audio</a>.</p>
+        </audio>
+        <p>Audio di atas adalah lagu yang sering dipakai Youtuber Windah Basudara dan tentu saja audio nya tidak ada copyright.</p>
+        </figure>
+        </section>
+
+    <!-- Tentang Halaman -->
+    <section id="tentang"></section>
+    <hr aria-hidden="true">
+    <h2>TENTANG HALAMAN</h2>
+    <p>Halaman ini dibuat untuk memenuhi tugas praktikum HTML sesi 1–14 dengan tema <mark>Jaringan Komputer dan Web HTML</mark>.</p>
+    <p>Profil Mahasiswa<br>
+        Nama    : Muhammad Fakhri Faisal<br>
+        Kelas   : TI-2024-KIP-P4<br>
+        Nim     : 41246943<br>
+    </p>
+    <p>Terima kasih sudah melihatnya sampai akhir, saya harap dapat diberikan kritikan dan saran agar bisa membuat web yang lebih bagus.</p>
+    <hr aria-hidden="true">
+    <p>&copy; <time datetime="2025">2025</time> Portal Jaringan & Web HTML</p>
+    </section>
+
+    <footer>
+    <p><a href="#home">Kembali ke atas</a></p>
+    </footer>
+</body>
+</html>
